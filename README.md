@@ -3,41 +3,40 @@
 A **Simple Task Manager / To-Do App** built with **PHP**, **MySQL**, and **Bootstrap 5**.  
 Users can register, login, create, edit, delete, and mark tasks as complete.  
 
-Project live in : localhost/projectname/todoApp/public/index.php
 
-## 💡 Features
+Follow these simple steps to run the To-Do App locally:
 
-- User Authentication: Register, Login, Logout
-- Secure password hashing (`password_hash`)
-- Add, Edit, Delete tasks
-- Mark tasks as Complete/Incomplete
-- Tasks are only visible to logged-in user
-- CSRF protection for all forms
-- PDO prepared statements to prevent SQL injection
-- Basic responsive UI with Bootstrap
+### 1. Clone the repository
+```bash
+git clone https://github.com/Jhony0000/todoApp.git
+cd todo-app
 
 
----
+2. CREATE DATABASE todo_app;
 
-## 📁 Project Structure
+3. Configure Database Connection
 
-todo-app/
-├─ public/ # Public folder / webroot
-│ ├─ index.php # Dashboard / Task list
-│ ├─ login.php # Login page
-│ ├─ register.php # Registration page
-│ ├─ logout.php # Logout script
-│ ├─ add_task.php # Add task backend
-│ ├─ edit_task.php # Edit task form
-│ ├─ update_task.php # Update task backend
-│ ├─ delete_task.php # Delete task backend
-│ ├─ toggle_task.php # Toggle complete/incomplete backend
-│ 
-├─ src/ # Backend helpers / libraries
-│ ├─ config.php # Configurations (DB, session)
-│ ├─ db.php # PDO database connection
-│ ├─ helpers.php # Helper functions (e.g., CSRF, escaping)
-│ └─ auth.php # Authentication functions
-├─ db/
-│ └─ schema.sql # Database schema
-└─ README.md
+Open src/config.php and update the database credentials:
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'todo_app');
+define('DB_USER', 'root'); 
+define('DB_PASS', '');     
+
+
+4. Start Local Server
+
+Use XAMPP, WAMP, or MAMP
+
+Place todo-app folder in htdocs (or equivalent)
+
+Start Apache and MySQL
+
+
+5. Access the App
+
+Open your browser and visit:
+http://localhost/todo-app/public/
+
+
+
+
